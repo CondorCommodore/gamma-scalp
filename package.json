@@ -1,0 +1,14 @@
+{
+  "name": "gamma-math-only-core",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "smoke": "tsx gamma-math-only-smoke.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
