@@ -14,6 +14,7 @@ A compact gamma scalp model centered on:
 
 - `gamma-math-only.ts`: the shareable core
 - `gamma-math-only-smoke.ts`: a minimal smoke test
+- `package.json`: minimal setup for running the smoke test
 
 ## Usage
 
@@ -55,7 +56,8 @@ If `event` is non-null, the model thinks a hedge should occur. The event include
 Run:
 
 ```bash
-npx tsx src/core/shareable/gamma-math-only-smoke.ts
+npm install
+npm run smoke
 ```
 
 This verifies threshold behavior, SML leaning, and SAL halt/resume.
